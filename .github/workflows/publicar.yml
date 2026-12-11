@@ -1,8 +1,11 @@
 name: Bit a Bit diário
 
 on:
+  # a rotina do Claude (7h43) envia posts/AAAA-MM-DD/roteiro.json: gera as telas e o Short como prévia
+  push:
+    branches: [main]
+    paths: ["posts/*/roteiro.json"]
   schedule:
-    - cron: "17 11 * * *"   # 08:17 Brasília: prepara o post do dia (prévia, sem publicar)
     - cron: "17 13 * * *"   # 10:17 Brasília: publica no Instagram e no YouTube
   workflow_dispatch:
     inputs:
@@ -45,13 +48,19 @@ jobs:
       TZ: America/Sao_Paulo
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Decidir o que fazer
         id: plano
         run: |
           DATA="${{ inputs.data }}"; [ -z "$DATA" ] && DATA=$(date +%Y-%m-%d)
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "${{ github.event.schedule }}" = "17 11 * * *" ]; then ACAO=preparar; else ACAO=publicar; fi
+            ACAO=publicar
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            ACAO=preparar
+            DATA=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | grep -oE 'posts/[0-9-]{10}/roteiro.json' | tail -1 | cut -d/ -f2)
+            [ -z "$DATA" ] && DATA=$(date +%Y-%m-%d)
           else
             ACAO="${{ inputs.acao }}"
           fi
@@ -59,7 +68,7 @@ jobs:
           case "$ACAO" in
             preparar|ensaio) PREPARAR=true ;;
             tudo) PREPARAR=true; PUBLICAR=true ;;
-            publicar) PUBLICAR=true; [ -f "posts/$DATA/publicacao.json" ] || PREPARAR=true ;;
+            publicar) PUBLICAR=true; [ -d "posts/$DATA/carrossel" ] || PREPARAR=true ;;
           esac
           echo "data=$DATA" >> "$GITHUB_OUTPUT"
           echo "preparar=$PREPARAR" >> "$GITHUB_OUTPUT"

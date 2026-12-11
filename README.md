@@ -3,16 +3,17 @@
 Publica sozinho, todo dia, o carrossel do @sigabitabit no Instagram e o Short no YouTube, com o
 visual do design system do Duet.
 
-## Como funciona
+## Como funciona (sem custo)
 
 | Horário (Brasília) | O que acontece |
 |---|---|
-| 08:17 | **Prepara.** O Claude busca as notícias de IA das últimas 24 h, escolhe a mais forte e escreve o roteiro seguindo o `DESIGN-SYSTEM.md`. A foto da capa vem do Pexels, as telas saem do `gerar.py` do Duet e o Short é montado com as peças do `shorts.py`. Tudo fica salvo em `posts/AAAA-MM-DD/` como prévia. |
-| 10:17 | **Publica** o carrossel no Instagram e o Short no YouTube. |
+| 07:43 | A **tarefa agendada do Claude** (já incluída na sua assinatura) busca as notícias de IA das últimas 24 h, escreve o roteiro seguindo o `DESIGN-SYSTEM.md`, confere com o `gerar.py` que tudo cabe e envia `posts/AAAA-MM-DD/roteiro.json` e `publicacao.json` para este repositório. |
+| logo depois | O GitHub (grátis em repositório público) pega a foto da capa no Pexels, gera as telas com o `gerar.py` do Duet e monta o Short com as peças do `shorts.py`. Fica como prévia em `posts/AAAA-MM-DD/`. |
+| 10:17 | **Publica** o carrossel no Instagram e o Short no YouTube (as APIs da Meta e do Google são gratuitas). |
 
-Entre 08:17 e 10:17 você pode conferir as telas em `posts/AAAA-MM-DD/carrossel/`. Para **não publicar** naquele dia, abra `posts/AAAA-MM-DD/publicacao.json` no GitHub e troque `"publicar": true` por `"publicar": false`. Você também pode editar a legenda ali.
+Entre a prévia e as 10:17 você pode conferir as telas em `posts/AAAA-MM-DD/carrossel/`. Para **não publicar** naquele dia, abra `posts/AAAA-MM-DD/publicacao.json` no GitHub e troque `"publicar": true` por `"publicar": false`. Você também pode editar a legenda ali.
 
-Se o `gerar.py` disser que um texto não coube, o roteiro volta para o Claude encurtar (até 2 vezes).
+Opcional e pago: com o secret `ANTHROPIC_API_KEY`, o próprio GitHub escreve o roteiro quando a tarefa do Claude não enviar nada.
 
 ## Botão manual
 
@@ -28,7 +29,7 @@ Settings → Secrets and variables → Actions → **New repository secret**. Nu
 
 | Secret | Para quê | De onde vem |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | escrever o roteiro | console.anthropic.com → API Keys |
+| `ANTHROPIC_API_KEY` | opcional e pago: reserva para escrever o roteiro | console.anthropic.com → API Keys |
 | `PEXELS_API_KEY` | foto da capa (opcional) | pexels.com/api |
 | `IG_USER_ID` e `META_ACCESS_TOKEN` | Instagram | veja abaixo |
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` e `YT_REFRESH_TOKEN` | YouTube | veja abaixo |

@@ -7,6 +7,7 @@ python scripts/rodar.py publicar [AAAA-MM-DD] [ambos|instagram|youtube] [URL_BAS
 """
 import datetime as dt
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -36,8 +37,8 @@ def gerar_telas(pasta: Path):
         r = run(RAIZ / "design_system" / "gerar.py", pasta / "roteiro.json", saida, check=False)
         if r.returncode == 0:
             break
-        if tentativa == 2:
-            raise SystemExit("O gerar.py continuou recusando telas depois de 2 correções.")
+        if tentativa == 2 or not os.environ.get("ANTHROPIC_API_KEY"):
+            raise SystemExit("O gerar.py recusou telas (texto longo demais):\n" + r.stdout)
         erros = "\n".join(l for l in r.stdout.splitlines() if not l.startswith("ok"))
         (pasta / ".erros.txt").write_text(erros)
         run(RAIZ / "scripts" / "gerar_roteiro.py", pasta, pasta / ".erros.txt")
@@ -49,8 +50,15 @@ def gerar_telas(pasta: Path):
 
 
 def preparar(pasta: Path):
-    run(RAIZ / "scripts" / "gerar_roteiro.py", pasta)
-    run(RAIZ / "scripts" / "foto_pexels.py", pasta)
+    import os
+    if (pasta / "roteiro.json").exists() and (pasta / "publicacao.json").exists():
+        print("Roteiro do dia já veio da rotina do Claude.")
+    elif os.environ.get("ANTHROPIC_API_KEY"):
+        run(RAIZ / "scripts" / "gerar_roteiro.py", pasta)
+    else:
+        raise SystemExit(f"Não há roteiro em {pasta}: a rotina das 7h43 ainda não enviou o post de hoje.")
+    if not (pasta / "foto.jpg").exists():
+        run(RAIZ / "scripts" / "foto_pexels.py", pasta)
     gerar_telas(pasta)
     run(RAIZ / "scripts" / "montar_short.py", pasta)
 
