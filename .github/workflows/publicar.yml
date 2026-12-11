@@ -1,0 +1,117 @@
+name: Bit a Bit diário
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # 08:17 Brasília: prepara o post do dia (prévia, sem publicar)
+    - cron: "17 13 * * *"   # 10:17 Brasília: publica no Instagram e no YouTube
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [ensaio, preparar, publicar, tudo]
+        default: ensaio
+      data:
+        description: "Data do post (AAAA-MM-DD). Vazio = hoje"
+        required: false
+        default: ""
+      destino:
+        description: "Onde publicar"
+        type: choice
+        options: [ambos, instagram, youtube]
+        default: ambos
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bitabit
+  cancel-in-progress: false
+
+jobs:
+  dia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACIDADE: ${{ vars.YT_PRIVACIDADE || 'public' }}
+      MODELO: ${{ vars.MODELO || 'claude-sonnet-5-5' }}
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decidir o que fazer
+        id: plano
+        run: |
+          DATA="${{ inputs.data }}"; [ -z "$DATA" ] && DATA=$(date +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "${{ github.event.schedule }}" = "17 11 * * *" ]; then ACAO=preparar; else ACAO=publicar; fi
+          else
+            ACAO="${{ inputs.acao }}"
+          fi
+          PREPARAR=false; PUBLICAR=false
+          case "$ACAO" in
+            preparar|ensaio) PREPARAR=true ;;
+            tudo) PREPARAR=true; PUBLICAR=true ;;
+            publicar) PUBLICAR=true; [ -f "posts/$DATA/publicacao.json" ] || PREPARAR=true ;;
+          esac
+          echo "data=$DATA" >> "$GITHUB_OUTPUT"
+          echo "preparar=$PREPARAR" >> "$GITHUB_OUTPUT"
+          echo "publicar=$PUBLICAR" >> "$GITHUB_OUTPUT"
+          echo "Data $DATA | ação $ACAO | preparar $PREPARAR | publicar $PUBLICAR"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Preparar o post (roteiro, foto, telas e Short)
+        if: steps.plano.outputs.preparar == 'true'
+        run: python scripts/rodar.py preparar "${{ steps.plano.outputs.data }}"
+
+      - name: Salvar no repositório
+        id: commit
+        if: always() && steps.plano.outputs.preparar == 'true'
+        run: |
+          git config user.name "bit-a-bit-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts
+          git commit -m "Post de ${{ steps.plano.outputs.data }}" || echo "nada novo"
+          git push
+
+      - name: Publicar
+        if: steps.plano.outputs.publicar == 'true'
+        run: |
+          SHA=$(git rev-parse HEAD)
+          python scripts/rodar.py publicar "${{ steps.plano.outputs.data }}" "${{ inputs.destino || 'ambos' }}" \
+            "https://raw.githubusercontent.com/${{ github.repository }}/$SHA"
+
+      - name: Guardar links
+        if: always() && steps.plano.outputs.publicar == 'true'
+        run: |
+          git config user.name "bit-a-bit-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts
+          git commit -m "Links do post de ${{ steps.plano.outputs.data }}" && git push || true
+
+      - name: Resumo
+        if: always()
+        run: |
+          P="posts/${{ steps.plano.outputs.data }}"
+          {
+            echo "## Bit a Bit, ${{ steps.plano.outputs.data }}"
+            [ -f "$P/publicacao.json" ] && python -c "import json;c=json.load(open('$P/publicacao.json'));print('**Tema:**',c['tema'],'  \n**Publicar:**',c.get('publicar',True));print();print(c['legenda'])"
+            [ -d "$P/carrossel" ] && echo && echo "Telas: https://github.com/${{ github.repository }}/tree/main/$P/carrossel"
+            [ -f "$P/instagram.txt" ] && echo "Instagram: $(cat $P/instagram.txt)"
+            [ -f "$P/youtube.txt" ] && echo "YouTube: $(cat $P/youtube.txt)"
+          } >> "$GITHUB_STEP_SUMMARY"

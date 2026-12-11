@@ -1,0 +1,59 @@
+{
+  "handle": "@sigabitabit",
+  "rodape": "direita",
+  "telas": [
+    {
+      "tipo": "capa",
+      "etiqueta": "IA · Google",
+      "titulo": "Essa foto é *real* ou foi feita por IA?",
+      "texto": "O Google quer te ajudar a descobrir",
+      "imagem": "PLACEHOLDER",
+      "credito": ""
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que mudou",
+      "titulo": "O detector do Google ficou maior",
+      "texto": "Agora ele reconhece as *marcas invisíveis* que várias ferramentas de IA colocam nos arquivos.",
+      "nota": {"texto": "Na prática: você envia o arquivo e ele procura essa marca.", "icone": "lupa"},
+      "fonte": "Google"
+    },
+    {
+      "tipo": "traduzindo",
+      "termo": "Marca d'água invisível",
+      "explicacao": "Um sinal escondido dentro do arquivo. Você não vê, mas o detector lê e avisa: isso saiu de uma IA."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Onde funciona",
+      "titulo": "Não é *só foto*",
+      "texto": "Ele olha três tipos de arquivo:",
+      "itens": [
+        {"texto": "Imagens", "sub": "Fotos, prints e montagens", "icone": "imagem"},
+        {"texto": "Vídeos", "sub": "Clipes e gravações", "icone": "video"},
+        {"texto": "Áudios", "sub": "Vozes e músicas", "icone": "audio"}
+      ]
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Por que importa",
+      "titulo": "Golpe com IA está cada vez *mais comum*",
+      "itens": [
+        {"texto": "Foto falsa de famoso", "sub": "Vendendo produto que ele nunca usou", "icone": "imagem"},
+        {"texto": "Voz clonada de parente", "sub": "Pedindo Pix com pressa", "icone": "audio"}
+      ],
+      "nota": "Ter como checar já ajuda muito."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Mas atenção",
+      "titulo": "Ele não pega tudo",
+      "texto": "Só reconhece o que tem essa marca. Se o arquivo não tiver, o detector não sabe dizer.",
+      "nota": {"texto": "Na dúvida, [desconfia] e confere em outra fonte.", "icone": "alerta"}
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Curtiu?"
+    }
+  ]
+}
