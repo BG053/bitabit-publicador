@@ -1,0 +1,15 @@
+{
+  "tema": "Radiologistas com IA acertam mais em exames",
+  "legenda": "Médico ou IA: quem acerta mais? Um estudo da UCL, em Londres, mostrou que a melhor resposta é: os dois juntos. 🧠\n\n11 radiologistas analisaram 564 ressonâncias de tumor no cérebro, com e sem ajuda de uma IA. Com a ferramenta, 8 deles acertaram mais e cada exame ficou cerca de um terço mais rápido. E a IA, ao receber a opinião do médico, ficou ainda melhor e parou de errar com tanta certeza.\n\nAinda é um teste, e a decisão final continua com o especialista. Mas mostra um caminho: IA como parceira, não substituta.\n\nArrasta pro lado pra entender e manda pra alguém da área da saúde!",
+  "hashtags": ["#inteligenciaartificial", "#IA", "#saude", "#medicina", "#radiologia", "#tecnologia", "#ciencia", "#inovacao", "#bitabit", "#IAnasaude"],
+  "short": {
+    "titulo": "Médico + IA acerta mais que cada um sozinho",
+    "descricao": "Estudo da UCL com 564 ressonâncias de tumor no cérebro mostra que a dupla funciona melhor."
+  },
+  "foto_busca": "mri brain scan",
+  "fontes": [
+    {"titulo": "EurekAlert / UCL: Bidirectional human-AI collaboration in brain tumour assessment", "url": "https://www.eurekalert.org/news-releases/1153977"},
+    {"titulo": "AuntMinnie: Human-AI collaboration improves brain tumor assessment", "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16581087/humanai-collaboration-improves-brain-tumor-assessment"}
+  ],
+  "publicar": true
+}

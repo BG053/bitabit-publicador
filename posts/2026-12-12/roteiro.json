@@ -1,0 +1,60 @@
+{
+  "handle": "@sigabitabit",
+  "rodape": "direita",
+  "telas": [
+    {
+      "tipo": "capa",
+      "etiqueta": "IA · Saúde",
+      "titulo": "Médico com IA acerta *mais* que cada um sozinho",
+      "texto": "Um estudo com exames de tumor no cérebro mostrou isso"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que aconteceu",
+      "titulo": "Radiologistas testaram uma IA na prática",
+      "texto": "Pesquisadores da UCL, em Londres, puseram 11 especialistas para analisar *564 ressonâncias* do cérebro, com e sem ajuda da IA.",
+      "fonte": "Nature Communications"
+    },
+    {
+      "tipo": "traduzindo",
+      "termo": "Contraste",
+      "explicacao": "Um líquido injetado na veia antes do exame para destacar o tumor. O teste era prever esse resultado sem a injeção."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O resultado",
+      "titulo": "Juntos, os dois *se saíram melhor*",
+      "texto": "Taxa de acerto em cada situação:",
+      "itens": [
+        {"texto": "Médico sozinho", "sub": "Acertou 69,8%", "icone": "lupa"},
+        {"texto": "Médico com IA", "sub": "Subiu para 74,3%", "icone": "check"},
+        {"texto": "IA com a opinião do médico", "sub": "84,2%, o melhor de todos", "icone": "robo"}
+      ]
+    },
+    {
+      "tipo": "numero",
+      "numero": "1/3",
+      "titulo": "a menos de tempo por exame",
+      "texto": "Com a IA, cada caso caiu de 45,6 para 30,6 segundos.",
+      "fonte": "UCL / AuntMinnie"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Por que importa",
+      "titulo": "A IA também *aprendeu* a duvidar",
+      "texto": "Sozinha, ela errava com total certeza. Com a resposta do médico, ficou mais cautelosa.",
+      "nota": {"texto": "8 dos 11 radiologistas acertaram mais com a ajuda.", "icone": "check"}
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Mas atenção",
+      "titulo": "Quem decide continua sendo o médico",
+      "texto": "Foi um teste com poucos médicos e uma tarefa só. Ainda não é rotina nos hospitais.",
+      "nota": {"texto": "Os autores dizem: a decisão final é [sempre] do especialista.", "icone": "alerta"}
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Curtiu?"
+    }
+  ]
+}
