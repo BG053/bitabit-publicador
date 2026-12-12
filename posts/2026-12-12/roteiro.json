@@ -26,9 +26,21 @@
       "titulo": "Juntos, os dois *se saíram melhor*",
       "texto": "Taxa de acerto em cada situação:",
       "itens": [
-        {"texto": "Médico sozinho", "sub": "Acertou 69,8%", "icone": "lupa"},
-        {"texto": "Médico com IA", "sub": "Subiu para 74,3%", "icone": "check"},
-        {"texto": "IA com a opinião do médico", "sub": "84,2%, o melhor de todos", "icone": "robo"}
+        {
+          "texto": "Médico sozinho",
+          "sub": "Acertou 69,8%",
+          "icone": "lupa"
+        },
+        {
+          "texto": "Médico com IA",
+          "sub": "Subiu para 74,3%",
+          "icone": "check"
+        },
+        {
+          "texto": "IA com a opinião do médico",
+          "sub": "84,2%, o melhor de todos",
+          "icone": "robo"
+        }
       ]
     },
     {
@@ -43,14 +55,20 @@
       "etiqueta": "Por que importa",
       "titulo": "A IA também *aprendeu* a duvidar",
       "texto": "Sozinha, ela errava com total certeza. Com a resposta do médico, ficou mais cautelosa.",
-      "nota": {"texto": "8 dos 11 radiologistas acertaram mais com a ajuda.", "icone": "check"}
+      "nota": {
+        "texto": "8 dos 11 radiologistas acertaram mais com a ajuda.",
+        "icone": "check"
+      }
     },
     {
       "tipo": "conteudo",
       "etiqueta": "Mas atenção",
       "titulo": "Quem decide continua sendo o médico",
       "texto": "Foi um teste com poucos médicos e uma tarefa só. Ainda não é rotina nos hospitais.",
-      "nota": {"texto": "Os autores dizem: a decisão final é [sempre] do especialista.", "icone": "alerta"}
+      "nota": {
+        "texto": "Os autores dizem: a decisão final é [sempre] do especialista.",
+        "icone": "alerta"
+      }
     },
     {
       "tipo": "fechamento",
