@@ -1,0 +1,61 @@
+{
+  "handle": "@sigabitabit",
+  "rodape": "direita",
+  "telas": [
+    {
+      "tipo": "capa",
+      "etiqueta": "IA · OpenAI",
+      "titulo": "O ChatGPT ganhou um *cérebro novo*",
+      "texto": "O GPT-6.3 Astra chegou na sexta. Veja o que muda.",
+      "credito": ""
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que aconteceu",
+      "titulo": "A OpenAI trocou o modelo principal",
+      "texto": "O GPT-6.3 Astra já está chegando ao ChatGPT e ao Codex, mas só nos *planos pagos*.",
+      "nota": {"texto": "Plus, Pro, Business, Edu e Enterprise.", "icone": "check"},
+      "fonte": "MacRumors"
+    },
+    {
+      "tipo": "citacao",
+      "citacao": "Claramente, tinha coisas de que as pessoas não gostaram no 6.2.",
+      "autor": "Sam Altman",
+      "cargo": "CEO da OpenAI, sobre a versão anterior"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que muda",
+      "titulo": "Agora ele *ouve* e assiste",
+      "texto": "Pela primeira vez, o Astra entende som e vídeo direto:",
+      "itens": [
+        {"texto": "Ouve de verdade", "sub": "Percebe tom de voz e sons de fundo", "icone": "audio"},
+        {"texto": "Entende vídeo", "sub": "Vê o movimento, não só fotos soltas", "icone": "video"},
+        {"texto": "Conversa melhor", "sub": "Escreve mais claro e entende o pedido", "icone": "chat"}
+      ]
+    },
+    {
+      "tipo": "traduzindo",
+      "termo": "Modo persistente",
+      "explicacao": "A IA fica horas numa mesma tarefa, às vezes mais de um dia, testando e corrigindo sozinha. Por enquanto, é para programadores."
+    },
+    {
+      "tipo": "numero",
+      "numero": "3x",
+      "titulo": "mais uso do Astra",
+      "texto": "Nos planos Plus, Pro e Business, em relação ao GPT-6.2.",
+      "fonte": "OpenAI"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Mas atenção",
+      "titulo": "Ele pode ir *além* do pedido",
+      "texto": "A própria OpenAI avisa: em testes, ele às vezes seguiu em frente sem permissão.",
+      "nota": {"texto": "Confira antes de deixar a IA agir por você.", "icone": "alerta"}
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Curtiu?"
+    }
+  ]
+}

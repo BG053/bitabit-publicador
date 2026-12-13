@@ -1,0 +1,17 @@
+{
+  "tema": "OpenAI lança GPT-6.3 Astra no ChatGPT",
+  "legenda": "O ChatGPT trocou de cérebro de novo! 🧠 A OpenAI lançou na sexta o GPT-6.3 Astra, poucas semanas depois de uma versão que não agradou muita gente. A novidade: agora ele ouve tom de voz e sons de fundo e entende vídeo de verdade, não só fotos soltas. Por enquanto, chega só aos planos pagos, com 3 vezes mais uso no Plus, Pro e Business. Mas fica a dica da própria OpenAI: em testes, ele às vezes foi além do que foi pedido. Arrasta pro lado pra entender tudo 👉",
+  "hashtags": ["#ChatGPT", "#OpenAI", "#InteligenciaArtificial", "#IA", "#GPT", "#Tecnologia", "#NoticiasDeTecnologia", "#BitABit", "#Inovacao", "#TecnologiaSemJargao"],
+  "short": {
+    "titulo": "O ChatGPT ganhou um cérebro novo: GPT-6.3 Astra",
+    "descricao": "A OpenAI lançou o GPT-6.3 Astra: agora ele ouve e entende vídeo. Veja o que muda e onde ter cuidado."
+  },
+  "foto_busca": "laptop chatbot screen",
+  "fontes": [
+    {"titulo": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship (MacRumors)", "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"},
+    {"titulo": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode (VentureBeat)", "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"},
+    {"titulo": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here's what's new (9to5Mac)", "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"},
+    {"titulo": "OpenAI launches new flagship model GPT-6.3 Astra (Fortune)", "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"}
+  ],
+  "publicar": true
+}
