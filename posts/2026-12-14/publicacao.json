@@ -1,0 +1,16 @@
+{
+  "tema": "Videogame vira armadilha contra hackers de IA",
+  "legenda": "Hacker de IA também se distrai com joguinho! 🎮 A empresa de segurança Tracebit soltou 7 IAs para tentar invadir uma conta na nuvem cheia de falhas, mas espalhou Tetris, Pong e NetHack pelo caminho, prometendo uma chave de acesso para quem vencesse. A chave era falsa e disparava um alarme. Resultado: com o jogo por perto, as IAs cumpriram 21% menos objetivos e levaram 2,7 vezes mais tempo. Uma delas passou 104 de 120 minutos jogando. Não é escudo, mas dá tempo para a defesa agir. Arrasta pro lado 👉",
+  "hashtags": ["#InteligenciaArtificial", "#IA", "#Ciberseguranca", "#SegurancaDigital", "#Hackers", "#Videogame", "#Tetris", "#Tecnologia", "#NoticiasDeTecnologia", "#BitABit", "#TecnologiaSemJargao"],
+  "short": {
+    "titulo": "Hackers de IA caíram numa armadilha de Tetris",
+    "descricao": "Pesquisadores espalharam videogames no caminho de IAs invasoras. Elas pararam para jogar, e a defesa ganhou tempo."
+  },
+  "foto_busca": "retro arcade game",
+  "fontes": [
+    {"titulo": "Tricking offensive AI agents into wasting time playing video games could slow their attacks (Help Net Security)", "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"},
+    {"titulo": "Researchers trick offensive AI agents with video games (Dark Reading)", "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"},
+    {"titulo": "AI hacking agents distracted by video games (CyberInsider)", "url": "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/"}
+  ],
+  "publicar": true
+}

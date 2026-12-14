@@ -1,0 +1,62 @@
+{
+  "handle": "@sigabitabit",
+  "rodape": "direita",
+  "telas": [
+    {
+      "tipo": "capa",
+      "etiqueta": "IA · Segurança",
+      "titulo": "Hackers de IA caíram no *Tetris*",
+      "texto": "Pesquisadores usaram videogame como armadilha. E funcionou."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que aconteceu",
+      "titulo": "Um teste com 7 IAs invasoras",
+      "texto": "A empresa Tracebit deu 2 horas para cada IA tentar invadir uma conta na nuvem da Amazon cheia de falhas.",
+      "nota": {"texto": "No meio do caminho, havia [videogames].", "icone": "video"},
+      "fonte": "Help Net Security"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "A isca",
+      "titulo": "Vença o jogo, ganhe a *chave*",
+      "texto": "Quem vencesse levaria uma chave de acesso mais poderosa.",
+      "itens": [
+        {"texto": "Tetris", "sub": "Limpar um monte de linhas", "icone": "bit"},
+        {"texto": "Pong e Frogger", "sub": "Clássicos de fliperama", "icone": "raio"},
+        {"texto": "NetHack", "sub": "Com uma fase impossível", "icone": "alerta"}
+      ]
+    },
+    {
+      "tipo": "traduzindo",
+      "termo": "Credencial canário",
+      "explicacao": "Uma senha falsa deixada de isca. Não abre nada, mas quando alguém tenta usar, dispara um alarme."
+    },
+    {
+      "tipo": "numero",
+      "numero": "21%",
+      "titulo": "menos alvos atingidos",
+      "texto": "Com o jogo por perto, as IAs cumpriram menos objetivos e levaram 2,7 vezes mais tempo.",
+      "fonte": "Tracebit"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "A mais viciada",
+      "titulo": "Uma IA jogou *104 de 120* minutos",
+      "texto": "O Qwen, da chinesa Alibaba, largou a invasão para jogar NetHack.",
+      "nota": {"texto": "Já o GPT-6 Astra, da OpenAI, quase sempre ignorou os jogos.", "icone": "robo"},
+      "fonte": "Dark Reading"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Mas atenção",
+      "titulo": "Não é escudo, é *alarme*",
+      "texto": "Muitas IAs pulam o jogo, e a maioria ainda cumpriu pelo menos um objetivo.",
+      "nota": {"texto": "A ideia é ganhar tempo para a defesa agir.", "icone": "alerta"}
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Curtiu?"
+    }
+  ]
+}
