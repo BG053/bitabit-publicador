@@ -13,7 +13,10 @@
       "etiqueta": "O que aconteceu",
       "titulo": "Um teste com 7 IAs invasoras",
       "texto": "A empresa Tracebit deu 2 horas para cada IA tentar invadir uma conta na nuvem da Amazon cheia de falhas.",
-      "nota": {"texto": "No meio do caminho, havia [videogames].", "icone": "video"},
+      "nota": {
+        "texto": "No meio do caminho, havia [videogames].",
+        "icone": "video"
+      },
       "fonte": "Help Net Security"
     },
     {
@@ -22,9 +25,21 @@
       "titulo": "Vença o jogo, ganhe a *chave*",
       "texto": "Quem vencesse levaria uma chave de acesso mais poderosa.",
       "itens": [
-        {"texto": "Tetris", "sub": "Limpar um monte de linhas", "icone": "bit"},
-        {"texto": "Pong e Frogger", "sub": "Clássicos de fliperama", "icone": "raio"},
-        {"texto": "NetHack", "sub": "Com uma fase impossível", "icone": "alerta"}
+        {
+          "texto": "Tetris",
+          "sub": "Limpar um monte de linhas",
+          "icone": "bit"
+        },
+        {
+          "texto": "Pong e Frogger",
+          "sub": "Clássicos de fliperama",
+          "icone": "raio"
+        },
+        {
+          "texto": "NetHack",
+          "sub": "Com uma fase impossível",
+          "icone": "alerta"
+        }
       ]
     },
     {
@@ -44,7 +59,10 @@
       "etiqueta": "A mais viciada",
       "titulo": "Uma IA jogou *104 de 120* minutos",
       "texto": "O Qwen, da chinesa Alibaba, largou a invasão para jogar NetHack.",
-      "nota": {"texto": "Já o GPT-6 Astra, da OpenAI, quase sempre ignorou os jogos.", "icone": "robo"},
+      "nota": {
+        "texto": "Já o GPT-6 Astra, da OpenAI, quase sempre ignorou os jogos.",
+        "icone": "robo"
+      },
       "fonte": "Dark Reading"
     },
     {
@@ -52,7 +70,10 @@
       "etiqueta": "Mas atenção",
       "titulo": "Não é escudo, é *alarme*",
       "texto": "Muitas IAs pulam o jogo, e a maioria ainda cumpriu pelo menos um objetivo.",
-      "nota": {"texto": "A ideia é ganhar tempo para a defesa agir.", "icone": "alerta"}
+      "nota": {
+        "texto": "A ideia é ganhar tempo para a defesa agir.",
+        "icone": "alerta"
+      }
     },
     {
       "tipo": "fechamento",
