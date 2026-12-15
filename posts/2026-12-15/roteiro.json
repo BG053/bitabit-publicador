@@ -13,7 +13,10 @@
       "etiqueta": "O que mudou",
       "titulo": "O Gemini Live virou um agente",
       "texto": "O modo de conversa por voz do Gemini não só responde mais: agora ele [resolve] o que você pede.",
-      "nota": {"texto": "Grátis, no Android e no iPhone.", "icone": "celular"},
+      "nota": {
+        "texto": "Grátis, no Android e no iPhone.",
+        "icone": "celular"
+      },
       "fonte": "Google"
     },
     {
@@ -26,9 +29,21 @@
       "etiqueta": "Na prática",
       "titulo": "Vários pedidos *ao mesmo tempo*",
       "itens": [
-        {"texto": "Achar um restaurante", "sub": "Perto do seu próximo compromisso", "icone": "lupa"},
-        {"texto": "Fazer uma lista pela câmera", "sub": "Aponte para o armário e vira planilha", "icone": "imagem"},
-        {"texto": "Comparar voos ou presentes", "sub": "Compartilhe a tela e ele resume", "icone": "texto"}
+        {
+          "texto": "Achar um restaurante",
+          "sub": "Perto do seu próximo compromisso",
+          "icone": "lupa"
+        },
+        {
+          "texto": "Fazer uma lista pela câmera",
+          "sub": "Aponte para o armário e vira planilha",
+          "icone": "imagem"
+        },
+        {
+          "texto": "Comparar voos ou presentes",
+          "sub": "Compartilhe a tela e ele resume",
+          "icone": "texto"
+        }
       ]
     },
     {
@@ -36,7 +51,10 @@
       "etiqueta": "O pulo do gato",
       "titulo": "Pode desligar que ele *continua*",
       "texto": "Ele termina o trabalho no Gmail, na Agenda, no Drive e na internet, e te avisa quando acabar.",
-      "nota": {"texto": "Antes de mandar e-mail ou mudar um convite, ele pede sua permissão.", "icone": "check"}
+      "nota": {
+        "texto": "Antes de mandar e-mail ou mudar um convite, ele pede sua permissão.",
+        "icone": "check"
+      }
     },
     {
       "tipo": "numero",
@@ -50,7 +68,10 @@
       "etiqueta": "Mas atenção",
       "titulo": "Nem tudo chegou ao Brasil",
       "texto": "A nova aba Agent, com resumo do dia e alertas, começou só nos EUA, Canadá, Austrália e Coreia do Sul.",
-      "nota": {"texto": "O próprio Google avisa: [acompanhe] de perto e interrompa se precisar.", "icone": "alerta"}
+      "nota": {
+        "texto": "O próprio Google avisa: [acompanhe] de perto e interrompa se precisar.",
+        "icone": "alerta"
+      }
     },
     {
       "tipo": "fechamento",
