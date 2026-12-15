@@ -1,0 +1,18 @@
+{
+  "tema": "Gemini Live agora faz tarefas por você",
+  "legenda": "Já pensou pedir pra IA resolver três coisas de uma vez e desligar? 📱 O Google transformou o Gemini Live, o modo de conversa por voz do Gemini, num agente: ele acha restaurante, monta lista pela câmera, compara voos na tela e continua trabalhando depois que você desliga, avisando quando terminar. É grátis no Android e no iPhone, em mais de 70 idiomas, e está chegando aos poucos. Antes de mandar e-mail ou mexer na sua agenda, ele pede permissão. A nova aba Agent, com resumo do dia, ainda não chegou ao Brasil. Arrasta pro lado 👉",
+  "hashtags": ["#InteligenciaArtificial", "#IA", "#Gemini", "#Google", "#AgenteDeIA", "#Produtividade", "#DicaDeApp", "#Tecnologia", "#NoticiasDeTecnologia", "#BitABit", "#TecnologiaSemJargao"],
+  "short": {
+    "titulo": "O Gemini agora faz tarefas por você (e não para quando você desliga)",
+    "descricao": "O Gemini Live virou agente: faz vários pedidos ao mesmo tempo, de graça, no Android e no iPhone."
+  },
+  "foto_busca": "smartphone voice assistant",
+  "fontes": [
+    {"titulo": "Gemini Live becomes a proactive personal agent (Google)", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"},
+    {"titulo": "Gemini Live gets a free AI agent upgrade that works after you hang up (How-To Geek)", "url": "https://www.howtogeek.com/google-gemini-live-receives-ai-agent/"},
+    {"titulo": "'Gemini agent' in the Gemini app is a new continuous chat that proactively messages you (9to5Google)", "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"},
+    {"titulo": "Google gives Gemini an agent makeover (Yahoo Finance)", "url": "https://finance.yahoo.com/technology/article/google-gives-gemini-an-agent-makeover-183106846.html"},
+    {"titulo": "Google introduces new Gemini Agent; new agentic capabilities in Gemini Live (The Tech Outlook)", "url": "https://www.thetechoutlook.com/new-release/software-apps/google-introduces-new-gemini-agent-new-agentic-capabilities-in-gemini-live-also-announced/"}
+  ],
+  "publicar": true
+}
