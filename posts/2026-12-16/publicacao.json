@@ -1,0 +1,17 @@
+{
+  "tema": "Lyria 4: IA do Google transforma hum em música",
+  "legenda": "Já pensou cantarolar uma ideia e ouvir a música pronta? 🎶 O Google lançou o Lyria 4, sua nova IA de música. Ela cria canções de até 5 minutos com voz, letra e instrumentos, e deixa mexer só no refrão, trocar a bateria, mudar o estilo ou traduzir a letra, inclusive para o português. Dá para testar no Flow Music; no app Gemini, por enquanto, só para assinantes do plano Ultra. Toda música sai com uma marca d'água inaudível, que mostra que foi feita por IA. Arrasta pro lado 👉",
+  "hashtags": ["#InteligenciaArtificial", "#IA", "#Google", "#Lyria4", "#MusicaComIA", "#Gemini", "#Musica", "#Tecnologia", "#NoticiasDeTecnologia", "#BitABit", "#TecnologiaSemJargao"],
+  "short": {
+    "titulo": "Cantarolou? A nova IA do Google transforma em música",
+    "descricao": "O Lyria 4, do Google, cria canções de até 5 minutos a partir de um hum, com voz e letra."
+  },
+  "foto_busca": "music studio headphones",
+  "fontes": [
+    {"titulo": "Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs and Edits Music (Tech Times)", "url": "https://www.techtimes.com/articles/332632/20261216/google-unveils-lyria-4-ai-music-model-that-turns-hums-songs-edits-music.htm"},
+    {"titulo": "Google's Lyria 4 turns a hummed melody into a full song you can edit (Martin Cid Magazine)", "url": "https://www.martincid.com/technology-sv/google-lyria-4-hummed-melody-five-minute-song-flow-music/"},
+    {"titulo": "Google DeepMind's Lyria 4 Edits AI Songs Section by Section (SQ Magazine)", "url": "https://sqmagazine.co.uk/google-deepmind-lyria-4-launch/"},
+    {"titulo": "Lyria 4: What Google's New Music Model Does and Costs (Fello AI)", "url": "https://felloai.com/lyria-4/"}
+  ],
+  "publicar": true
+}

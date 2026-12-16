@@ -1,0 +1,58 @@
+{
+  "handle": "@sigabitabit",
+  "rodape": "direita",
+  "telas": [
+    {
+      "tipo": "capa",
+      "etiqueta": "IA · Google",
+      "titulo": "Cantarolou? A IA do Google *faz a música*",
+      "texto": "O novo Lyria 4 transforma um hum numa canção inteira"
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "O que aconteceu",
+      "titulo": "O Google lançou o Lyria 4",
+      "texto": "É a nova IA de música do Google. Ela cria canções de até *5 minutos*, com voz, letra e instrumentos.",
+      "nota": {"texto": "Antes de tocar, ela planeja a música: intro, verso, refrão, ponte e final.", "icone": "texto"},
+      "fonte": "Google DeepMind"
+    },
+    {
+      "tipo": "traduzindo",
+      "termo": "Stem",
+      "explicacao": "Cada parte separada de uma música: só a bateria, só a voz, só o violão. Dá para trocar uma sem mexer no resto."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Como funciona",
+      "titulo": "Você dá a ideia, *ela monta*",
+      "itens": [
+        {"texto": "Cantarolar", "sub": "Seu hum vira canção", "icone": "audio"},
+        {"texto": "Editar um trecho", "sub": "Muda só o refrão", "icone": "raio"},
+        {"texto": "Traduzir a letra", "sub": "Português incluído", "icone": "chat"},
+        {"texto": "Mudar o estilo", "sub": "Mantém a melodia", "icone": "bit"}
+      ]
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Onde usar",
+      "titulo": "Já dá para testar *em alguns lugares*",
+      "itens": [
+        {"texto": "Flow Music", "sub": "Site e app do Google, com tudo liberado", "icone": "celular"},
+        {"texto": "App Gemini", "sub": "Prévia só para o plano Ultra", "icone": "robo"},
+        {"texto": "YouTube Shorts", "sub": "Trilhas pelo Dream Track", "icone": "video"}
+      ],
+      "nota": "O Google não divulgou a lista de países."
+    },
+    {
+      "tipo": "conteudo",
+      "etiqueta": "Mas atenção",
+      "titulo": "Tem marca e tem limite",
+      "texto": "Toda música sai com uma marca d'água que você não escuta, mas o app Gemini consegue checar.",
+      "nota": {"texto": "O Google admite: ajuste fino da mixagem e pronúncia em algumas línguas [ainda precisam melhorar].", "icone": "alerta"}
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Curtiu?"
+    }
+  ]
+}
